@@ -10,7 +10,9 @@ import os
 
 # Warm, blameless, and specific: a 12:03 fish lunch perfumes the
 # whole floor until Friday, so the salmon is asked, kindly, to
-# work from home instead.
+# work from home instead. The wording is kept at 141 characters
+# so it stays comfortably inside the 160-character gate while
+# naming the exact time that causes the problem.
 LINE = (
     "With gratitude: fish reheated at 12:03 perfumes the floor "
     "till Friday, so please let the salmon work from home - "
